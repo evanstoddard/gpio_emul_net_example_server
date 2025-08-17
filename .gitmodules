@@ -1,0 +1,3 @@
+[submodule "vendor/gpio_emul_net"]
+	path = vendor/gpio_emul_net
+	url = git@github.com:evanstoddard/gpio_emul_net.git
